@@ -1,0 +1,8 @@
+main {
+    width: 900px;
+    margin: 0 auto;
+}
+
+#game-area {
+    border: 2px solid black;
+}
